@@ -24,7 +24,7 @@ pip install darts
 
 ## الكلمات اللي بتضيفها
 
-**900 عنصراً عربياً** (الدوال: 834، الثوابت: 66).
+**881 عنصراً عربياً** (الدوال: 818، الثوابت: 63).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -439,15 +439,6 @@ pip install darts
 | `سهام_موديلس_فوريكاستينج_ريجريسيون_ينسيمبل_موديل_ريجريسيون_ينسيمبل_موديل` | `darts.models.forecasting.regression_ensemble_model.RegressionEnsembleModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_ريجريسيون_ينسيمبل_موديل_ريجريسيون_ينسيمبل_موديل_فيت` | `darts.models.forecasting.regression_ensemble_model.RegressionEnsembleModel.fit` | دالة |
 | `سهام_موديلس_فوريكاستينج_ريجريسيون_ينسيمبل_موديل_ريجريسيون_ينسيمبل_موديل_ينسيمبل` | `darts.models.forecasting.regression_ensemble_model.RegressionEnsembleModel.ensemble` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_اريما_اوتو_ARIMA` | `darts.models.forecasting.sf_auto_arima.AutoARIMA` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_تباتس_اوتو_TBATS` | `darts.models.forecasting.sf_auto_tbats.AutoTBATS` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_ثيتا_اوتو_ثيتا` | `darts.models.forecasting.sf_auto_theta.AutoTheta` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_سيس_اوتو_CES` | `darts.models.forecasting.sf_auto_ces.AutoCES` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_مفليس_اوتو_MFLES` | `darts.models.forecasting.sf_auto_mfles.AutoMFLES` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_اوتو_يتس_اوتو_ETS` | `darts.models.forecasting.sf_auto_ets.AutoETS` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_تباتس_TBATS` | `darts.models.forecasting.sf_tbats.TBATS` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_كروستون_كروستون` | `darts.models.forecasting.sf_croston.Croston` | دالة |
-| `سهام_موديلس_فوريكاستينج_سف_موديل_إحصاءات_فوريكاست_موديل` | `darts.models.forecasting.sf_model.StatsForecastModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_سكليرن_موديل_SK_ليرن_كلاسيفير_موديل` | `darts.models.forecasting.sklearn_model.SKLearnClassifierModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_سكليرن_موديل_SK_ليرن_موديل` | `darts.models.forecasting.sklearn_model.SKLearnModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_سكليرن_موديل_SK_ليرن_موديل_بريديكت` | `darts.models.forecasting.sklearn_model.SKLearnModel.predict` | دالة |
@@ -517,7 +508,6 @@ pip install darts
 | `سهام_موديلس_فوريكاستينج_مولتيفاريات_موديل_مولتيفاريات_موديل_بريديكت` | `darts.models.forecasting.multivariate_model.MultivariateModel.predict` | دالة |
 | `سهام_موديلس_فوريكاستينج_مولتيفاريات_موديل_مولتيفاريات_موديل_فيت` | `darts.models.forecasting.multivariate_model.MultivariateModel.fit` | دالة |
 | `سهام_موديلس_فوريكاستينج_نبيتس_نبيتس_موديل` | `darts.models.forecasting.nbeats.NBEATSModel` | دالة |
-| `سهام_موديلس_فوريكاستينج_نف_موديل_نيورال_فوريكاست_موديل` | `darts.models.forecasting.nf_model.NeuralForecastModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_نلينير_N_لينير_موديل` | `darts.models.forecasting.nlinear.NLinearModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_نهيتس_N_هي_TS_موديل` | `darts.models.forecasting.nhits.NHiTSModel` | دالة |
 | `سهام_موديلس_فوريكاستينج_نيف_ينسيمبل_موديل_نيف_ينسيمبل_موديل` | `darts.models.forecasting.naive_ensemble_model.NaiveEnsembleModel` | دالة |
@@ -783,12 +773,6 @@ pip install darts
 | `سهام_وتيلس_ليكيليهود_موديلس_سكليرن_كوانتيل_ريجريسيون_بريديكت_ليكيليهود_باراميتيرس` | `darts.utils.likelihood_models.sklearn.QuantileRegression.predict_likelihood_parameters` | دالة |
 | `سهام_وتيلس_ليكيليهود_موديلس_سكليرن_كوانتيل_ريجريسيون_عينة` | `darts.utils.likelihood_models.sklearn.QuantileRegression.sample` | دالة |
 | `سهام_وتيلس_ليكيليهود_موديلس_سكليرن_مولتي_كوانتيل_ريجريسيون` | `darts.utils.likelihood_models.sklearn.MultiQuantileRegression` | دالة |
-| `سهام_وتيلس_ملفلو_اوتولوج` | `darts.utils.mlflow.autolog` | دالة |
-| `سهام_وتيلس_ملفلو_جلب_افتراضي_بيب_ريكويريمينتس` | `darts.utils.mlflow.get_default_pip_requirements` | دالة |
-| `سهام_وتيلس_ملفلو_جلب_افتراضي_كوندا_ينف` | `darts.utils.mlflow.get_default_conda_env` | دالة |
-| `سهام_وتيلس_ملفلو_حمّل_موديل` | `darts.utils.mlflow.load_model` | دالة |
-| `سهام_وتيلس_ملفلو_ساف_موديل` | `darts.utils.mlflow.save_model` | دالة |
-| `سهام_وتيلس_ملفلو_سجل_موديل` | `darts.utils.mlflow.log_model` | دالة |
 | `سهام_وتيلس_موديل_سيليكتيون_ترين_تيست_قسّم` | `darts.utils.model_selection.train_test_split` | دالة |
 | `سهام_وتيلس_موديل_سيليكتيون_قسّم_وقت_سيريس_تسلسل` | `darts.utils.model_selection.SplitTimeSeriesSequence` | دالة |
 | `سهام_وتيلس_موديل_سيليكتيون_قسّم_وقت_سيريس_تسلسل_ماك_سبليتير` | `darts.utils.model_selection.SplitTimeSeriesSequence.make_splitter` | دالة |
@@ -909,9 +893,6 @@ pip install darts
 | `سهام_وتيلس_تيميسيريس_جينيراتيون_هيرارتشي_TAG` | `darts.utils.timeseries_generation.HIERARCHY_TAG` | ثابت |
 | `سهام_وتيلس_ليكيليهود_موديلس_TYPE_تشيكينج` | `darts.utils.likelihood_models.TYPE_CHECKING` | ثابت |
 | `سهام_وتيلس_ليكيليهود_موديلس_تورتش_MIN_كاوتشي_GAMMA_سامبلينج` | `darts.utils.likelihood_models.torch.MIN_CAUCHY_GAMMA_SAMPLING` | ثابت |
-| `سهام_وتيلس_ملفلو_TORCH_افيلابل` | `darts.utils.mlflow.TORCH_AVAILABLE` | ثابت |
-| `سهام_وتيلس_ملفلو_فلافور_NAME` | `darts.utils.mlflow.FLAVOR_NAME` | ثابت |
-| `سهام_وتيلس_ملفلو_ملموديل_FILE_NAME` | `darts.utils.mlflow.MLMODEL_FILE_NAME` | ثابت |
 | `سهام_وتيلس_موديل_سيليكتيون_MODEL_AWARE` | `darts.utils.model_selection.MODEL_AWARE` | ثابت |
 | `سهام_وتيلس_موديل_سيليكتيون_سيمبل` | `darts.utils.model_selection.SIMPLE` | ثابت |
 | `سهام_وتيلس_هيستوريكال_فوريكاستس_TYPE_تشيكينج` | `darts.utils.historical_forecasts.TYPE_CHECKING` | ثابت |
